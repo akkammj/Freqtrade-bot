@@ -1,0 +1,2 @@
+# Freqtrade-bot
+Robot
